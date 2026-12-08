@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: graphviz-anywidget
-  version: "0.8.0"
+  version: "0.8.1"
   python_min: '3.10'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/graphviz_anywidget-${{ version }}.tar.gz
-  sha256: 5a5216b01df37154cc45d1e8491c88e32539ee8def3eceb0d6f4add83184c3de
+  sha256: dc0262616c58aacfd28213b3006b550df9898a05c5bbd9f0a983923f1354e907
 
 build:
   number: 0
